@@ -25,7 +25,7 @@ OpenWatcomで生成してください。
 
 ・PC-88版
 
-二段構えIPL。ipl.asmまたはfastipl.asmとtest_main.asmをアセンブル後、asmmake_2d.exeでバイナリを指定して.d88を作成
+二段構えIPL。ipl.asmまたはfastipl.asmとtest_main.asmをアセンブル後、make_2d.exeでバイナリを指定して.d88を作成
 
 ・X1版
 
