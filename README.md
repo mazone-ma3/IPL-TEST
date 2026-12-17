@@ -21,6 +21,18 @@ z88dkで生成してください。
 
 OpenWatcomで生成してください。
 
+以下、2026/12/18追加(Google AI検索と作成)
 
+・PC-88版
+
+二段構えIPL。ipl.asmとtest_main.asmをアセンブル後、asmmake_2d.exeでバイナリを指定して.d88を作成
+
+・X1版
+
+IPLのロード機能を使います。test_x1.asmをアセンブル後、z88toxld882.exeでバイナリを指定して.d88を作成
+
+・FM-7/77AV版
+
+llvm-mc6809を使用してmake.bat(2D用、BIOS使用)、make2.bat(2DD用、FDC直接操作)で.d77を作成します。バイナリは300番地開始で用意してください。.batは環境に応じて修正してください。
 
 
